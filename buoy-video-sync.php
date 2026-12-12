@@ -4,7 +4,7 @@ declare(strict_types=1);
  * Plugin Name: Buoy Video Sync
  * Plugin URI: https://wpbuoy.com/product/video-sync
  * Description: Sync YouTube videos, playlists, and channels from a single channel into WordPress posts with metadata and thumbnails.
- * Version: 3.4.0
+ * Version: 3.4.1
  * Author: Martin Cipriano
  * License: GPLv2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -12,7 +12,6 @@ declare(strict_types=1);
  * Domain Path: /languages
  * Requires at least: 6.0
  * Requires PHP: 8.0
- * Tested up to: 7.1
  *
  * @package Buoy_Video_Sync
  */
@@ -28,7 +27,7 @@ if ( defined( 'BUOYVS_PRO' ) || in_array( 'buoy-video-sync-pro/buoy-video-sync-p
 }
 
 // Define plugin constants.
-define( 'BUOYVS_VERSION', '3.4.0' );
+define( 'BUOYVS_VERSION', '3.4.1' );
 define( 'BUOYVS_PLUGIN_FILE', __FILE__ );
 define( 'BUOYVS_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'BUOYVS_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
